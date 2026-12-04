@@ -1,0 +1,25 @@
+type,MCMOEA loss,MCMOEA win,Tie,metric,comparison,LLM-Phi loss,LLM-Phi win
+Beam,1.0,0.0,4,hv,MCMOEA_vs_LLM-Phi,,
+Type-I,4.0,28.0,3,hv,MCMOEA_vs_LLM-Phi,,
+Type-II,22.0,10.0,13,hv,MCMOEA_vs_LLM-Phi,,
+Type-III,33.0,3.0,9,hv,MCMOEA_vs_LLM-Phi,,
+Beam,3.0,0.0,2,hv,MCMOEA_vs_LLM-Qwen,,
+Type-I,4.0,29.0,2,hv,MCMOEA_vs_LLM-Qwen,,
+Type-II,24.0,9.0,12,hv,MCMOEA_vs_LLM-Qwen,,
+Type-III,34.0,3.0,8,hv,MCMOEA_vs_LLM-Qwen,,
+Beam,,,5,hv,LLM-Phi_vs_LLM-Qwen,0.0,0.0
+Type-I,,,17,hv,LLM-Phi_vs_LLM-Qwen,13.0,5.0
+Type-II,,,34,hv,LLM-Phi_vs_LLM-Qwen,8.0,3.0
+Type-III,,,36,hv,LLM-Phi_vs_LLM-Qwen,3.0,6.0
+Beam,0.0,1.0,4,igd_plus,MCMOEA_vs_LLM-Phi,,
+Type-I,5.0,30.0,0,igd_plus,MCMOEA_vs_LLM-Phi,,
+Type-II,22.0,10.0,13,igd_plus,MCMOEA_vs_LLM-Phi,,
+Type-III,28.0,4.0,13,igd_plus,MCMOEA_vs_LLM-Phi,,
+Beam,1.0,0.0,4,igd_plus,MCMOEA_vs_LLM-Qwen,,
+Type-I,5.0,30.0,0,igd_plus,MCMOEA_vs_LLM-Qwen,,
+Type-II,23.0,9.0,13,igd_plus,MCMOEA_vs_LLM-Qwen,,
+Type-III,28.0,8.0,9,igd_plus,MCMOEA_vs_LLM-Qwen,,
+Beam,,,5,igd_plus,LLM-Phi_vs_LLM-Qwen,0.0,0.0
+Type-I,,,19,igd_plus,LLM-Phi_vs_LLM-Qwen,13.0,3.0
+Type-II,,,35,igd_plus,LLM-Phi_vs_LLM-Qwen,7.0,3.0
+Type-III,,,35,igd_plus,LLM-Phi_vs_LLM-Qwen,5.0,5.0
