@@ -1,0 +1,88 @@
+{
+  "n_runs": 11,
+  "n_gen": 1000,
+  "pop_multiplier": 10,
+  "seed_base": 1000,
+  "concepts": {
+    "SolidRectangular": {
+      "n_var": 4,
+      "pop_size": 40,
+      "n_runs": 11,
+      "n_gen": 1000,
+      "n_pooled_before_final_nd": 440,
+      "n_reference_points": 183,
+      "f1_range": [
+        10.117208820703727,
+        134.08187420594962
+      ],
+      "f2_range": [
+        1.8518518518518525e-05,
+        0.000776041130408044
+      ]
+    },
+    "HollowRectangular": {
+      "n_var": 5,
+      "pop_size": 50,
+      "n_runs": 11,
+      "n_gen": 1000,
+      "n_pooled_before_final_nd": 550,
+      "n_reference_points": 209,
+      "f1_range": [
+        15.449384453849369,
+        74.69624901052636
+      ],
+      "f2_range": [
+        2.6729963219570617e-05,
+        0.0010897775185037546
+      ]
+    },
+    "EquilateralTBeam": {
+      "n_var": 4,
+      "pop_size": 40,
+      "n_runs": 11,
+      "n_gen": 1000,
+      "n_pooled_before_final_nd": 440,
+      "n_reference_points": 185,
+      "f1_range": [
+        14.847561395082742,
+        185.6139517897209
+      ],
+      "f2_range": [
+        1.9199999999999996e-05,
+        0.0006678351029421609
+      ]
+    },
+    "SquareChannel": {
+      "n_var": 6,
+      "pop_size": 60,
+      "n_runs": 11,
+      "n_gen": 1000,
+      "n_pooled_before_final_nd": 660,
+      "n_reference_points": 267,
+      "f1_range": [
+        8.590105453403313,
+        60.845544710009456
+      ],
+      "f2_range": [
+        4.932036536529755e-05,
+        0.000699546611117975
+      ]
+    },
+    "TaperedChannel": {
+      "n_var": 7,
+      "pop_size": 70,
+      "n_runs": 11,
+      "n_gen": 1000,
+      "n_pooled_before_final_nd": 770,
+      "n_reference_points": 304,
+      "f1_range": [
+        10.31395092729688,
+        45.55314698118191
+      ],
+      "f2_range": [
+        8.613571800237917e-05,
+        0.0008331603759238293
+      ]
+    }
+  }
+}
