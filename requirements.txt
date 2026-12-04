@@ -1,0 +1,7 @@
+pymoo==0.6.2
+numpy
+scipy
+pandas
+matplotlib
+requests
+statsmodels

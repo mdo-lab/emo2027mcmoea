@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "LLM-Guided Resource Allocation in Multi-Concept Multi-Objective Optimization: code and data"
+authors:
+  - family-names: Singh
+    given-names: Hemant Kumar
+    affiliation: "The University of New South Wales"
+  - family-names: Ray
+    given-names: Tapabrata
+    affiliation: "The University of New South Wales"
+license: CC-BY-NC-4.0
+preferred-citation:
+  type: conference-paper
+  title: "LLM-Guided Resource Allocation in Multi-Concept Multi-Objective Optimization"
+  authors:
+    - family-names: Singh
+      given-names: Hemant Kumar
+    - family-names: Ray
+      given-names: Tapabrata
+  collection-title: "Evolutionary Multi-Criterion Optimization (EMO 2027)"
+  collection-type: proceedings
+  conference:
+    name: "Evolutionary Multi-Criterion Optimization (EMO 2027)"
+  publisher:
+    name: Springer
+  year: 2027
